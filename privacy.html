@@ -15,11 +15,11 @@
     <main>
       <p class="draft">Draft — pending legal review</p>
       <h1>Privacy Policy</h1>
-      <p class="muted">Draft of 18 December 2026. This text describes the current test version of the app.</p>
+      <p class="muted">Draft of 21 December 2026. This text describes the current test version of the app.</p>
 <h2>The short version</h2>
 <ul>
   <li>MATCHED is only for people aged 18 or older.</li>
-  <li>The characters are AI. To write their replies, your messages are sent to Google Gemini.</li>
+  <li>The characters are AI. To write their replies, your messages are sent to Google Gemini. It also makes the AI voices.</li>
   <li>We do not sell your personal data and we show no ads.</li>
   <li>You can delete single memories, whole characters you made, or your account inside the app.</li>
   <li>Please do not share anything in a chat that you would not want a service provider to process.</li>
@@ -32,6 +32,8 @@
 <p>Every character is fictional. Nobody writes the replies by hand. When you send a message, our server sends the text needed for an answer to <strong>Google Gemini</strong>, the AI service of Google: your latest messages, the description of the character, and the notes the character keeps about your chat. We do not add your name, email address or account number, but your messages may contain whatever you wrote in them. The same service makes the notes of the character and helps to check whether a message is about a crisis.</p>
 <p><strong>Current test version:</strong> it uses the free tier of Gemini. Google may use this content to improve its products, and people at Google may read it. Before the app opens to the public we plan to move to a paid tier with different terms, and we will update this page and ask for your consent again.</p>
 
+<p><strong>Voice.</strong> When you tap “Listen” under a message of a character, our server sends the text of that message to Google Gemini, which turns it into speech with an AI voice. The voices are artificial. The app does not record you and does not use the microphone.</p>
+
 <h2>3. What we store, why and for how long</h2>
 <div class="table">
 <table>
@@ -39,9 +41,10 @@
   <tbody>
     <tr><td>Email address, date of birth, result of the age check, consents, preferences</td><td>Signing in, access for adults only, sorting characters</td><td>While your account exists. If you are under 18, we keep only the result of the check, not the date.</td></tr>
     <tr><td>Matches, relationship levels and chat messages</td><td>So that your chats are saved and open on any phone</td><td>While your account exists, or until you delete a character you made</td></tr>
+    <tr><td>Voice messages: audio files of messages you listened to, in private storage</td><td>To play them again without making them anew</td><td>As long as the chat they belong to</td></tr>
     <tr><td>Memories: short notes and a summary made by AI from your chat</td><td>So that the character remembers what you talked about</td><td>Until you delete them, at most while your account exists</td></tr>
     <tr><td>Characters you create, and characters you hide</td><td>To show them, or not to show them</td><td>Until you change it, at most while your account exists</td></tr>
-    <tr><td>Your plan, number of messages per day, time zone</td><td>Message limits and protection against abuse</td><td>While your account exists</td></tr>
+    <tr><td>Your plan, number of messages per day and of voice messages per week or month, time zone</td><td>Message limits and protection against abuse</td><td>While your account exists</td></tr>
     <tr><td>Technical cost records of AI requests, without text</td><td>Controlling costs</td><td>Without a time limit. The link to you is removed when you delete your account.</td></tr>
     <tr><td>Records that a safety filter was triggered, without text</td><td>Safety</td><td>While your account exists</td></tr>
     <tr><td>Reports: the character, the reason and the text of a message you report</td><td>Reviewing rule violations</td><td>Without a time limit. The text and the link to you are removed when you delete your account.</td></tr>
@@ -64,7 +67,7 @@
 <h2>7. Who processes data for us</h2>
 <ul>
   <li><strong>Supabase</strong>: database, sign-in and server, located in Ireland.</li>
-  <li><strong>Google</strong>: Gemini for AI replies, and Gmail for sending sign-in codes.</li>
+  <li><strong>Google</strong>: Gemini for AI replies and AI voices, and Gmail for sending sign-in codes.</li>
   <li><strong>PostHog</strong>: usage statistics, EU, only with your consent.</li>
   <li><strong>Sentry</strong>: crash reports, EU.</li>
 </ul>
