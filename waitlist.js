@@ -2,7 +2,7 @@
 'use strict';
 
 // Shows the form. The server has its own switch: select admin.open_waitlist(true);
-const IS_OPEN = false;
+const IS_OPEN = true;
 const ENDPOINT = 'https://tgvzfqrbhorrqhfvhzpw.supabase.co/functions/v1/waitlist';
 // Raise it (here and in the Edge Function) when the text of the consent changes.
 const CONSENT_VERSION = 1;
