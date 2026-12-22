@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src https://tgvzfqrbhorrqhfvhzpw.supabase.co; base-uri 'none'; form-action 'none'">
+    <title>Delete your account · MATCHED</title>
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="landing.css">
+    <script src="delete-account.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="index.html">MATCHED</a>
+      <nav aria-label="Pages"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="content-rules.html">Content Rules</a></nav>
+    </header>
+    <main>
+      <h1>Delete your account</h1>
+      <p>Here you can delete your account of the MATCHED app, also when the app is no longer on your phone. In the app you find the same under Profile &gt; Delete account.</p>
+
+      <h2>What is deleted right away</h2>
+      <ul>
+        <li>Your profile: email address, date of birth, consents and preferences</li>
+        <li>Your matches, chats, voice messages and relationship levels</li>
+        <li>What the characters remember about you</li>
+        <li>The characters you created</li>
+        <li>Your plan and your message counters</li>
+      </ul>
+      <h2>What remains</h2>
+      <ul>
+        <li>Cost records and reports, without text and without a link to you</li>
+        <li>The crisis log: time, type and a code made from your account number, no text. We keep it for 3 years for reports required by law.</li>
+        <li>Statistics and crash reports that do not contain your account</li>
+      </ul>
+      <p class="muted">Backups may exist for a limited time. More in the <a href="privacy.html">Privacy Policy</a>. If you joined the beta waitlist, that list is separate: write to <a href="mailto:matchedai.app@gmail.com">matchedai.app@gmail.com</a> to be removed.</p>
+
+      <section id="tool" class="tool" aria-labelledby="tool-title">
+        <h2 id="tool-title">Delete it now</h2>
+        <noscript><p class="notice">Please turn on JavaScript, or write to matchedai.app@gmail.com.</p></noscript>
+
+        <form id="ask" novalidate>
+          <p>We send a code to your email to make sure that the account is yours.</p>
+          <div class="field">
+            <label for="email">Email of your account</label>
+            <input id="email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" required aria-describedby="email-error">
+            <p id="email-error" class="error" hidden>Enter a valid email, for example name@example.com.</p>
+          </div>
+          <button class="button" type="submit">Send me a code</button>
+          <p id="ask-problem" class="error" role="alert"></p>
+        </form>
+
+        <form id="confirm" novalidate hidden>
+          <p id="sent" tabindex="-1"></p>
+          <div class="field">
+            <label for="code">Code from the email</label>
+            <input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="12" required aria-describedby="code-error">
+            <p id="code-error" class="error" hidden>Enter the code from the email.</p>
+          </div>
+          <div class="field">
+            <label class="check"><input type="checkbox" name="sure" required aria-describedby="sure-error"> <span>I understand that my account and all my chats will be deleted for good. This cannot be undone.</span></label>
+            <p id="sure-error" class="error" hidden>Please confirm this first.</p>
+          </div>
+          <button class="button" type="submit">Delete my account</button>
+          <p id="confirm-problem" class="error" role="alert"></p>
+          <p><button id="back" class="link" type="button">Use another email or get a new code</button></p>
+        </form>
+
+        <div id="done" class="notice" tabindex="-1" hidden>
+          <h3>Your account is deleted</h3>
+          <p>You can now remove the app from your phone. If it is still open, it will ask you to sign in.</p>
+        </div>
+        <p class="muted">The code does not arrive or something else does not work? Write to <a href="mailto:matchedai.app@gmail.com">matchedai.app@gmail.com</a> from the email of your account.</p>
+      </section>
+    </main>
+    <footer>MATCHED is for adults aged 18 or older. Every character is fictional and is an AI.</footer>
+  </body>
+</html>
