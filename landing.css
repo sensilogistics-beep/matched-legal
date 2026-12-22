@@ -1,0 +1,70 @@
+/* Only for index.html. Colours follow the app, see /theme. */
+html { scroll-behavior: smooth; }
+.landing { background: linear-gradient(#5a1a2b, #0b0b0d 620px) #0b0b0d no-repeat; }
+.landing main, .landing footer { max-width: 1040px; }
+.landing section { padding: 28px 0; }
+.landing h2 { font-size: 26px; margin: 0 0 14px; }
+.landing h3 { font-size: 18px; margin: 0 0 4px; }
+.landing p { margin: 0 0 12px; }
+:focus-visible { outline: 3px solid #f5f1ec; outline-offset: 3px; }
+#join:focus, #thanks:focus { outline: none; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; padding: 10px 16px; background: #0b0b0d; }
+
+.hero { text-align: center; padding-top: 44px !important; }
+.hero h1 { font-size: clamp(38px, 12vw, 76px); letter-spacing: 0.16em; margin: 0 -0.16em 14px 0; }
+.landing .lead { font-size: clamp(19px, 5vw, 24px); line-height: 1.45; max-width: 600px; margin: 0 auto 18px; }
+.landing .pill {
+  display: inline-block; margin-bottom: 24px; padding: 7px 16px; border-radius: 99px;
+  background: #f5f1ec; color: #0b0b0d; font-size: 15px; font-weight: 700;
+}
+.button {
+  display: inline-block; min-height: 52px; padding: 13px 30px; border: 0; border-radius: 18px; cursor: pointer;
+  background: linear-gradient(100deg, #b04760, #7a2338); color: #fff; font-family: inherit; font-size: 18px; font-weight: 700; line-height: 1.45;
+  text-decoration: none;
+}
+.button:disabled { opacity: 0.6; cursor: default; }
+
+.shots { display: flex; gap: 16px; margin: 0 -20px 14px; padding: 4px 20px 12px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 20px; }
+.shots li { flex: 0 0 min(66vw, 236px); margin: 0; scroll-snap-align: start; text-align: center; font-weight: 600; }
+.shots img { display: block; width: 100%; height: auto; margin-bottom: 8px; border: 1px solid #4a4a52; border-radius: 26px; background: #17171b; }
+
+.steps, .safety { display: grid; gap: 14px; margin: 0 0 14px; padding: 0; list-style: none; }
+.steps { counter-reset: step; }
+.steps li, .safety li { margin: 0; padding: 18px; border: 1px solid #34343b; border-radius: 20px; background: #17171b; }
+.steps li { counter-increment: step; }
+.steps li::before { content: counter(step); color: #e89bac; font-weight: 700; }
+.steps p { margin: 0; }
+.safety strong { display: block; }
+
+.join { max-width: 560px; margin: 0 auto; }
+.field { margin: 0 0 20px; padding: 0; border: 0; }
+.field > label:not(.check), legend { display: block; margin-bottom: 6px; padding: 0; font-weight: 600; }
+input[type='email'], select {
+  width: 100%; min-height: 52px; padding: 10px 14px; border: 1px solid #85808a; border-radius: 14px;
+  background: #17171b; color: #f5f1ec; font: inherit;
+}
+.choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.choices label, .check { display: flex; gap: 10px; align-items: center; min-height: 48px; }
+.choices label { justify-content: center; gap: 8px; border: 1px solid #85808a; border-radius: 14px; background: #17171b; }
+.check { align-items: flex-start; }
+input[type='radio'], input[type='checkbox'] { flex: none; width: 20px; height: 20px; margin: 0; accent-color: #c4566f; }
+.check input { width: 24px; height: 24px; margin-top: 2px; }
+.landing .hint { margin: 6px 0 0; color: #a8a29e; font-size: 15px; }
+.landing .error { margin: 6px 0 0; color: #ffb3b9; font-size: 15px; font-weight: 600; }
+[aria-invalid='true'] { border-color: #ffb3b9 !important; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.notice { padding: 18px; border: 1px solid #c4566f; border-radius: 20px; background: rgba(196, 86, 111, 0.16); }
+.notice p:last-child { margin: 0; }
+form .button { width: 100%; }
+[hidden] { display: none !important; }
+.landing footer nav { justify-content: center; margin-bottom: 12px; }
+.landing footer a { padding: 6px 0; }
+.landing footer { text-align: center; }
+
+@media (min-width: 700px) {
+  .steps { grid-template-columns: repeat(4, 1fr); }
+  .safety { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1040px) { .shots { justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
